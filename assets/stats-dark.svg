@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="GitHub activity for sleepy-daemon">
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace; }
+  .eyebrow { font-size: 11px; letter-spacing: 2.5px; fill: #8b949e; }
+  .label { font-size: 11px; letter-spacing: 1.5px; fill: #8b949e; }
+  .value { font-size: 28px; font-weight: 600; fill: #e6edf3; }
+  .unit  { font-size: 12px; fill: #8b949e; }
+  .lang  { font-size: 13px; fill: #e6edf3; }
+  .pct   { font-size: 13px; fill: #8b949e; }
+</style>
+<rect x="0.5" y="0.5" width="839" height="213" rx="10" fill="none" stroke="#30363d"/>
+<rect x="0" y="0" width="120" height="2" rx="1" fill="#3fb950" opacity="0.9">
+  <animate attributeName="x" values="-120;840" dur="5s" repeatCount="indefinite"/>
+</rect>
+<text x="32" y="38" class="eyebrow" opacity="0">GITHUB ACTIVITY<animate attributeName="opacity" values="0;1" dur="0.5s" begin="0s" fill="freeze"/></text>
+<g opacity="0" transform="translate(32.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.15s" fill="freeze"/>
+  <text y="0" class="label">COMMITS</text>
+  <text y="30" class="value">469</text>
+  <text y="48" class="unit">past year</text>
+</g>
+<g opacity="0" transform="translate(226.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.24s" fill="freeze"/>
+  <text y="0" class="label">PULL REQUESTS</text>
+  <text y="30" class="value">38</text>
+  <text y="48" class="unit">all time</text>
+</g>
+<g opacity="0" transform="translate(420.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.33s" fill="freeze"/>
+  <text y="0" class="label">ISSUES</text>
+  <text y="30" class="value">2</text>
+  <text y="48" class="unit">all time</text>
+</g>
+<g opacity="0" transform="translate(614.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.42s" fill="freeze"/>
+  <text y="0" class="label">STARS EARNED</text>
+  <text y="30" class="value">25</text>
+  <text y="48" class="unit">all repos</text>
+</g>
+<g opacity="0" transform="translate(32.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.51s" fill="freeze"/>
+  <text y="0" class="label">CURRENT STREAK</text>
+  <text y="30" class="value">0</text>
+  <text y="48" class="unit">days</text>
+</g>
+<g opacity="0" transform="translate(226.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.60s" fill="freeze"/>
+  <text y="0" class="label">LONGEST STREAK</text>
+  <text y="30" class="value">6</text>
+  <text y="48" class="unit">days, past year</text>
+</g>
+<g opacity="0" transform="translate(420.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.69s" fill="freeze"/>
+  <text y="0" class="label">CONTRIBUTIONS</text>
+  <text y="30" class="value">519</text>
+  <text y="48" class="unit">past year</text>
+</g>
+<g opacity="0" transform="translate(614.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.78s" fill="freeze"/>
+  <text y="0" class="label">REPOSITORIES</text>
+  <text y="30" class="value">5</text>
+  <text y="48" class="unit">owned</text>
+</g>
+</svg>
