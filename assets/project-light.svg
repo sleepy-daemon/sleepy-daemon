@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="Currently building: Nativra">
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace; }
+  .eyebrow { font-size: 11px; letter-spacing: 2.5px; fill: #656d76; }
+  .title { font-size: 26px; font-weight: 600; fill: #1f2328; }
+  .desc  { font-size: 13.5px; fill: #656d76; }
+  .chip  { font-size: 11.5px; fill: #1f2328; }
+</style>
+<rect x="0.5" y="0.5" width="839" height="169" rx="10" fill="none" stroke="#d0d7de"/>
+<!-- scanning accent line along the top edge -->
+<rect x="0" y="0" width="120" height="2" rx="1" fill="#1a7f37" opacity="0.9">
+  <animate attributeName="x" values="-120;840" dur="4.5s" repeatCount="indefinite"/>
+</rect>
+<!-- live dot -->
+<circle cx="34" cy="36" r="4" fill="#1a7f37"/>
+<circle cx="34" cy="36" r="4" fill="none" stroke="#1a7f37" stroke-width="1.5">
+  <animate attributeName="r" values="4;11" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+</circle>
+<text x="52" y="40" class="eyebrow">CURRENTLY BUILDING</text>
+<text x="32" y="82" class="title">Nativra</text>
+<text x="32" y="108" class="desc">A source-first UI component toolkit for React Native.</text>
+<text x="32" y="128" class="desc">Add components via CLI, then own the code.</text>
+<g transform="translate(32,142)">
+  <rect width="96" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="48" y="14" text-anchor="middle" class="chip">React Native</text>
+  <rect x="104" width="86" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="147" y="14" text-anchor="middle" class="chip">NativeWind</text>
+  <rect x="198" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="222" y="14" text-anchor="middle" class="chip">Expo</text>
+  <rect x="254" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="278" y="14" text-anchor="middle" class="chip">CLI</text>
+</g>
+<!-- terminal-style install line -->
+<g transform="translate(520,60)">
+  <rect width="290" height="64" rx="8" fill="none" stroke="#d0d7de"/>
+  <text x="16" y="26" class="desc" fill="#656d76">$</text>
+  <text x="32" y="26" class="chip" opacity="0">npx nativra-cli add button
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="6s" repeatCount="indefinite"/></text>
+  <text x="32" y="48" class="desc" opacity="0">✓ component added
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.38;0.9;1" dur="6s" repeatCount="indefinite"/></text>
+</g>
+</svg>
