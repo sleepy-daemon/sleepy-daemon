@@ -71,20 +71,17 @@ I build mobile apps, developer tools and small games, mostly in TypeScript. Late
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sleepy-daemon&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e&icon_color=3fb950&ring_color=3fb950">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sleepy-daemon&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=1f2328&text_color=656d76&icon_color=1a7f37&ring_color=1a7f37">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sleepy-daemon&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e&icon_color=3fb950&ring_color=3fb950" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=656d76">
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="GitHub activity: commits, pull requests, issues, stars, streaks" src="assets/stats-dark.svg" width="840">
 </picture>
 
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sleepy-daemon&hide_border=true&background=00000000&ring=3fb950&fire=3fb950&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sleepy-daemon&hide_border=true&background=00000000&ring=1a7f37&fire=1a7f37&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=656d76&dates=656d76&stroke=d0d7de">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=sleepy-daemon&hide_border=true&background=00000000&ring=3fb950&fire=3fb950&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d" width="520">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img alt="Most used languages" src="assets/languages-dark.svg" width="840">
 </picture>
 
 </div>
