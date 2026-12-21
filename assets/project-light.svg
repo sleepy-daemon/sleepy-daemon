@@ -19,13 +19,13 @@
 </circle>
 <text x="52" y="40" class="eyebrow">CURRENTLY BUILDING</text>
 <text x="32" y="82" class="title">Nativra</text>
-<text x="32" y="108" class="desc">A source-first UI component toolkit for React Native.</text>
-<text x="32" y="128" class="desc">Add components via CLI, then own the code.</text>
+<text x="32" y="108" class="desc">shadcn/ui for mobile: copy the source, own the code.</text>
+<text x="32" y="128" class="desc">39+ components · 16 blocks · 8 screen templates</text>
 <g transform="translate(32,142)">
   <rect width="96" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="48" y="14" text-anchor="middle" class="chip">React Native</text>
-  <rect x="104" width="86" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="147" y="14" text-anchor="middle" class="chip">NativeWind</text>
-  <rect x="198" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="222" y="14" text-anchor="middle" class="chip">Expo</text>
-  <rect x="254" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="278" y="14" text-anchor="middle" class="chip">CLI</text>
+  <rect x="104" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="128" y="14" text-anchor="middle" class="chip">Expo</text>
+  <rect x="160" width="86" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="203" y="14" text-anchor="middle" class="chip">NativeWind</text>
+  <rect x="254" width="48" height="20" rx="10" fill="none" stroke="#d0d7de"/><text x="278" y="14" text-anchor="middle" class="chip">MCP</text>
 </g>
 <!-- terminal-style install line -->
 <g transform="translate(520,60)">

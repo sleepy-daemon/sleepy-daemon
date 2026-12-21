@@ -7,49 +7,62 @@
 </picture>
 
 <a href="https://github.com/sleepy-daemon?tab=repositories"><img src="https://img.shields.io/badge/repositories-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.npmjs.com/package/nativra-cli"><img src="https://img.shields.io/badge/nativra--cli-npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm"></a>
+<a href="https://www.npmjs.com/package/nativra-cli"><img src="https://img.shields.io/npm/v/nativra-cli?style=flat-square&logo=npm&label=nativra-cli&color=CB3837" alt="nativra-cli on npm"></a>
+<a href="https://www.npmjs.com/package/nativra-cli"><img src="https://img.shields.io/npm/dt/nativra-cli?style=flat-square&label=downloads&color=2ea043" alt="npm downloads"></a>
 
 </div>
 
 <br>
 
-I build apps, developer tools and small games. Lately that means React Native tooling and AI-assisted workflows.
+I build mobile apps, developer tools and small games, mostly in TypeScript. Lately that means React Native tooling and workflows where AI agents are first-class users of the tools I ship.
 
 <br>
 
 ## Currently building
 
 <div align="center">
-<a href="https://github.com/Imdvlpr99/nativra">
+<a href="https://github.com/sleepy-daemon/nativra">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/project-light.svg">
-    <img alt="Nativra: a source-first UI component toolkit for React Native" src="assets/project-dark.svg" width="840">
+    <img alt="Nativra: shadcn/ui for mobile. A source-first UI library and CLI for React Native and Expo" src="assets/project-dark.svg" width="840">
   </picture>
 </a>
 </div>
 
+<p align="center">
+  <a href="https://nativra.vercel.app/playground">Playground</a> ·
+  <a href="https://nativra.vercel.app">Docs</a> ·
+  <a href="https://github.com/sleepy-daemon/nativra">Source</a> ·
+  <a href="https://www.npmjs.com/package/nativra-cli">npm</a>
+</p>
+
 <br>
 
-## Other work
+## Selected work
 
-| Project | What it is |
-| :-- | :-- |
-| [**Juragan — The Game**](https://github.com/EepyDaemonSpace/Juragan-The-Game) | Indie idle tycoon about business management and progression. |
-| [**RN Journey Recovery**](https://rn-journey-recovery.vercel.app/) | Exploring journey-recovery experiences in React Native. |
-| [**More experiments**](https://github.com/sleepy-daemon?tab=repositories) | Small tools and prototypes that sometimes grow up. |
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [**Nativra**](https://github.com/sleepy-daemon/nativra) | Source-first UI library, CLI and MCP server for React Native and Expo. | TypeScript, pnpm, Turborepo, Vite |
+| [**React Native Journey Recovery**](https://rn-journey-recovery.vercel.app) | Saves and restores interrupted flows after app kills and crashes. | TypeScript, tsup, Vitest |
+| [**Kantong**](https://github.com/sleepy-daemon/kantong) | Personal finance tracker for iOS and Android. | Expo, Supabase, TanStack Query |
+| [**Kampung Kita**](https://github.com/EepyDaemonSpace/Kampung-Kita) | Isometric farm-and-town builder that runs in the browser. | Phaser, React, Supabase, PWA |
+| [**Juragan**](https://github.com/EepyDaemonSpace/Juragan-The-Game) | Endless Indonesian street-food tycoon. | Phaser, Zustand, Supabase, PWA |
 
 <br>
 
 ## Stack
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,git,vercel,figma&theme=dark&perline=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,git,vercel,figma&theme=light&perline=10">
-    <img alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, Git, Vercel, Figma" src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,git,vercel,figma&theme=dark&perline=10">
-  </picture>
-</p>
+| | |
+| :-- | :-- |
+| **Languages** | TypeScript · JavaScript · Dart · Kotlin · Java · PHP · SQL |
+| **Mobile** | React Native · Expo (Router, EAS) · NativeWind · Flutter · Android |
+| **Web & games** | React · Vite · Tailwind CSS · Phaser · PWA |
+| **Backend & data** | Node.js · Hono · Supabase (Postgres) · Firebase · REST |
+| **Libraries** | Zustand · TanStack Query · Zod |
+| **Tooling** | pnpm · Turborepo · Vitest · Playwright · ESLint · tsup |
+| **Infra & CI** | GitHub Actions · CodeQL · Vercel · Fly.io · Docker |
+| **AI** | Claude Code · Model Context Protocol (MCP) |
 
 <br>
 
@@ -63,9 +76,9 @@ I build apps, developer tools and small games. Lately that means React Native to
   <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=sleepy-daemon&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e&icon_color=3fb950&ring_color=3fb950" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=656d76">
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=656d76">
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sleepy-daemon&layout=compact&langs_count=6&hide=html,css,mdx&hide_border=true&bg_color=00000000&title_color=e6edf3&text_color=8b949e" height="165">
 </picture>
 
 <picture>
