@@ -15,7 +15,7 @@
 <text x="32" y="38" class="eyebrow" opacity="0">GITHUB ACTIVITY<animate attributeName="opacity" values="0;1" dur="0.5s" begin="0s" fill="freeze"/></text>
 <g opacity="0" transform="translate(32.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.15s" fill="freeze"/>
   <text y="0" class="label">COMMITS</text>
-  <text y="30" class="value">469</text>
+  <text y="30" class="value">476</text>
   <text y="48" class="unit">past year</text>
 </g>
 <g opacity="0" transform="translate(226.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.24s" fill="freeze"/>
@@ -35,8 +35,8 @@
 </g>
 <g opacity="0" transform="translate(32.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.51s" fill="freeze"/>
   <text y="0" class="label">CURRENT STREAK</text>
-  <text y="30" class="value">0</text>
-  <text y="48" class="unit">days</text>
+  <text y="30" class="value">1</text>
+  <text y="48" class="unit">day</text>
 </g>
 <g opacity="0" transform="translate(226.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.60s" fill="freeze"/>
   <text y="0" class="label">LONGEST STREAK</text>
@@ -45,7 +45,7 @@
 </g>
 <g opacity="0" transform="translate(420.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.69s" fill="freeze"/>
   <text y="0" class="label">CONTRIBUTIONS</text>
-  <text y="30" class="value">519</text>
+  <text y="30" class="value">526</text>
   <text y="48" class="unit">past year</text>
 </g>
 <g opacity="0" transform="translate(614.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.78s" fill="freeze"/>
