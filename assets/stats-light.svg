@@ -30,12 +30,12 @@
 </g>
 <g opacity="0" transform="translate(614.0,70)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.42s" fill="freeze"/>
   <text y="0" class="label">STARS EARNED</text>
-  <text y="30" class="value">25</text>
+  <text y="30" class="value">33</text>
   <text y="48" class="unit">all repos</text>
 </g>
 <g opacity="0" transform="translate(32.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.51s" fill="freeze"/>
   <text y="0" class="label">CURRENT STREAK</text>
-  <text y="30" class="value">2</text>
+  <text y="30" class="value">0</text>
   <text y="48" class="unit">days</text>
 </g>
 <g opacity="0" transform="translate(226.0,144)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.60s" fill="freeze"/>
