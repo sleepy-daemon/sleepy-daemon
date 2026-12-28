@@ -19,19 +19,19 @@
 </rect>
 <text x="32" y="38" class="eyebrow" opacity="0">MOST USED LANGUAGES<animate attributeName="opacity" values="0;1" dur="0.5s" begin="0s" fill="freeze"/></text>
 <g clip-path="url(#bar)">
-    <rect x="32.00" y="54" width="752.78" height="10" fill="#3fb950" opacity="1"/>
-    <rect x="786.78" y="54" width="18.74" height="10" fill="#3fb950" opacity="0.8"/>
-    <rect x="807.52" y="54" width="1.00" height="10" fill="#3fb950" opacity="0.62"/>
+    <rect x="32.00" y="54" width="753.84" height="10" fill="#3fb950" opacity="1"/>
+    <rect x="787.84" y="54" width="17.69" height="10" fill="#3fb950" opacity="0.8"/>
+    <rect x="807.53" y="54" width="1.00" height="10" fill="#3fb950" opacity="0.62"/>
 </g>
 <g opacity="0" transform="translate(32.0,98)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.90s" fill="freeze"/>
   <circle cx="4" cy="-4" r="4" fill="#3fb950" opacity="1"/>
   <text x="16" class="lang">TypeScript</text>
-  <text x="235" text-anchor="end" class="pct">97.3%</text>
+  <text x="235" text-anchor="end" class="pct">97.4%</text>
 </g>
 <g opacity="0" transform="translate(290.7,98)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.00s" fill="freeze"/>
   <circle cx="4" cy="-4" r="4" fill="#3fb950" opacity="0.8"/>
   <text x="16" class="lang">JavaScript</text>
-  <text x="235" text-anchor="end" class="pct">2.7%</text>
+  <text x="235" text-anchor="end" class="pct">2.5%</text>
 </g>
 <g opacity="0" transform="translate(549.3,98)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.10s" fill="freeze"/>
   <circle cx="4" cy="-4" r="4" fill="#3fb950" opacity="0.62"/>
