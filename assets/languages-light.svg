@@ -19,8 +19,8 @@
 </rect>
 <text x="32" y="38" class="eyebrow" opacity="0">MOST USED LANGUAGES<animate attributeName="opacity" values="0;1" dur="0.5s" begin="0s" fill="freeze"/></text>
 <g clip-path="url(#bar)">
-    <rect x="32.00" y="54" width="753.84" height="10" fill="#1a7f37" opacity="1"/>
-    <rect x="787.84" y="54" width="17.69" height="10" fill="#1a7f37" opacity="0.8"/>
+    <rect x="32.00" y="54" width="754.01" height="10" fill="#1a7f37" opacity="1"/>
+    <rect x="788.01" y="54" width="17.52" height="10" fill="#1a7f37" opacity="0.8"/>
     <rect x="807.53" y="54" width="1.00" height="10" fill="#1a7f37" opacity="0.62"/>
 </g>
 <g opacity="0" transform="translate(32.0,98)"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.90s" fill="freeze"/>
